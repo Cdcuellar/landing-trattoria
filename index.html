@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trattoria Pane e Basilico · Cocina italiana casera en Popayán</title>
+  <meta name="description" content="Trattoria Pane e Basilico: pasta fresca hecha en casa cada día y pizza al horno de leña en Popayán, Colombia. Mira la carta y reserva tu mesa por WhatsApp.">
+  <meta name="theme-color" content="#c8361e">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Trattoria Pane e Basilico · Cocina italiana casera">
+  <meta property="og:description" content="Pasta fresca hecha en casa y pizza al horno de leña en Popayán. Reserva tu mesa por WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&h=630&q=70">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Trattoria Pane e Basilico, ir al inicio">
+        <svg class="logo-leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 14 13 6 28 4c-1 15-10 23-23 23z"/><path class="vein" d="M5 27c6-7 12-13 19-18"/></svg>
+        <span class="logo-text"><small>Trattoria</small>Pane e Basilico</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+        </ul>
+        <a class="btn btn-tomato btn-small" href="#reservas">Reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-note">Cocina italiana casera en Popayán</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">La pasta se estira a mano.</span>
+            <span class="line">La pizza sale del fuego.</span>
+          </h1>
+          <p class="hero-lead">Cada mañana amasamos la pasta fresca y encendemos el horno de leña. Ven con calma: aquí la comida se sirve como en casa de la nonna.</p>
+          <div class="hero-actions">
+            <a class="btn btn-tomato" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20Trattoria%20Pane%20e%20Basilico." target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Reserva tu mesa
+            </a>
+            <a class="btn btn-ghost" href="#carta">Ver la carta</a>
+          </div>
+          <p class="fiction-note">Sitio ficticio · Proyecto de portafolio</p>
+        </div>
+
+        <figure class="hero-oven">
+          <div class="oven-arch">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=70" alt="Pizza recién horneada con tomate, mozzarella y albahaca sobre una mesa de madera" width="900" height="1100" fetchpriority="high">
+          </div>
+          <figcaption class="oven-tag">Horno de leña a 450 °C</figcaption>
+        </figure>
+      </div>
+      <div class="gingham-strip" aria-hidden="true"></div>
+    </section>
+
+    <!-- Carta -->
+    <section class="section carta" id="carta" aria-labelledby="carta-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="carta-title">La carta</h2>
+          <p>Platos cortos, ingredientes simples y precios claros. Lo que no está fresco, no sale de la cocina.</p>
+        </div>
+
+        <div class="menu-card gingham-frame reveal">
+          <div class="menu-tabs" role="tablist" aria-label="Categorías de la carta">
+            <button class="menu-tab" role="tab" id="tab-antipasti" aria-controls="menu-panel" aria-selected="true" data-cat="antipasti">Antipasti</button>
+            <button class="menu-tab" role="tab" id="tab-pasta" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-cat="pasta">Pasta</button>
+            <button class="menu-tab" role="tab" id="tab-pizza" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-cat="pizza">Pizza</button>
+            <button class="menu-tab" role="tab" id="tab-dolci" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-cat="dolci">Dolci</button>
+            <button class="menu-tab" role="tab" id="tab-bebidas" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-cat="bebidas">Bebidas</button>
+          </div>
+
+          <div class="menu-panel" id="menu-panel" role="tabpanel" aria-labelledby="tab-antipasti" tabindex="0">
+            <p class="menu-panel-intro" id="menu-intro"></p>
+            <ul class="menu-list" id="menu-list"></ul>
+          </div>
+          <p class="menu-foot">Precios en pesos colombianos (COP). Pregunta por opciones sin gluten.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="section nosotros" id="nosotros" aria-labelledby="nosotros-title">
+      <div class="container nosotros-grid">
+        <figure class="nosotros-photo reveal">
+          <img src="https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=70" alt="Spaghetti con salsa de tomate enrollados en un tenedor" width="800" height="1000" loading="lazy">
+        </figure>
+        <div class="nosotros-copy reveal">
+          <h2 id="nosotros-title">Una mesa larga y una receta de familia</h2>
+          <p>Pane e Basilico empezó con un cuaderno de recetas escrito a mano y una mesa de madera donde cabían todos. La idea sigue igual: pocas mesas, cocina abierta y platos que se preparan cuando los pides.</p>
+          <p>El nombre viene de lo primero que llega a la mesa: pan caliente del horno y una hoja de albahaca recién cortada.</p>
+
+          <ul class="pillars">
+            <li class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30h36M10 30c0 7 6 11 14 11s14-4 14-11"/><path d="M15 24c2-4 4-4 6 0s4 4 6 0 4-4 6 0"/><path d="M15 17c2-4 4-4 6 0s4 4 6 0 4-4 6 0"/></svg>
+              <div>
+                <h3>Pasta fresca cada día</h3>
+                <p>Harina, huevo y paciencia. Se amasa en la mañana y se sirve el mismo día.</p>
+              </div>
+            </li>
+            <li class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40V26a18 18 0 0 1 36 0v14z"/><path d="M15 40V30a9 9 0 0 1 18 0v10"/><path d="M24 38c-3-2-4-5-2-8 0 2 2 3 3 2 2-2 0-4 1-6 3 3 4 9-2 12z"/></svg>
+              <div>
+                <h3>Horno de leña</h3>
+                <p>La pizza se cocina en noventa segundos, con borde inflado y un toque ahumado.</p>
+              </div>
+            </li>
+            <li class="pillar">
+              <svg class="pillar-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 8h22a4 4 0 0 1 4 4v28H14a4 4 0 0 1-4-4z"/><path d="M10 36a4 4 0 0 1 4-4h22"/><path d="M17 15h12M17 21h9"/></svg>
+              <div>
+                <h3>Recetas de la nonna</h3>
+                <p>La lasagna, el ragú y el tiramisú salen del mismo cuaderno de siempre.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="section galeria" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="galeria-title">Galería</h2>
+          <p>Así se ve una noche cualquiera en la trattoria. Toca una foto para verla en grande.</p>
+        </div>
+        <ul class="gallery-grid">
+          <li class="reveal"><button class="gallery-item" type="button" data-full="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1600&q=75"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=70" alt="Pizza margherita con hojas de albahaca fresca" width="700" height="700" loading="lazy"></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1600&q=75"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=700&q=70" alt="Plato de pasta con salsa de tomate y queso rallado" width="700" height="700" loading="lazy"></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=75"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="Salón del restaurante con mesas de madera y luz cálida" width="700" height="700" loading="lazy"></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=1600&q=75"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=70" alt="Porción de tiramisú espolvoreada con cacao" width="700" height="700" loading="lazy"></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1600&q=75"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=70" alt="Pasta servida en un plato hondo vista desde arriba" width="700" height="700" loading="lazy"></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=75"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="Mesa servida con copas y platos en un restaurante" width="700" height="700" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Horarios y ubicación -->
+    <section class="section horarios" id="horarios" aria-labelledby="horarios-title">
+      <div class="container horarios-grid">
+        <div class="horarios-copy reveal">
+          <h2 id="horarios-title">Horarios y ubicación</h2>
+          <p class="city">Popayán, Colombia</p>
+          <table class="hours">
+            <caption class="visually-hidden">Horario de atención</caption>
+            <tbody>
+              <tr data-day="2"><th scope="row">Martes</th><td>12:00 m. – 10:00 p. m.</td></tr>
+              <tr data-day="3"><th scope="row">Miércoles</th><td>12:00 m. – 10:00 p. m.</td></tr>
+              <tr data-day="4"><th scope="row">Jueves</th><td>12:00 m. – 10:00 p. m.</td></tr>
+              <tr data-day="5"><th scope="row">Viernes</th><td>12:00 m. – 10:00 p. m.</td></tr>
+              <tr data-day="6"><th scope="row">Sábado</th><td>12:00 m. – 10:00 p. m.</td></tr>
+              <tr data-day="0"><th scope="row">Domingo</th><td>12:00 m. – 10:00 p. m.</td></tr>
+              <tr data-day="1" class="closed"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+          <p class="today-status" id="today-status" aria-live="polite"></p>
+        </div>
+        <div class="map-frame reveal">
+          <iframe title="Mapa de la ciudad de Popayán, Cauca" src="https://maps.google.com/maps?q=Popay%C3%A1n%2C%20Cauca&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservas -->
+    <section class="section reservas" id="reservas" aria-labelledby="reservas-title">
+      <div class="container reservas-grid">
+        <div class="reservas-copy reveal">
+          <h2 id="reservas-title">Reserva tu mesa</h2>
+          <p>Llena los datos y te abrimos WhatsApp con el mensaje listo para enviar. Te confirmamos la mesa por el mismo chat.</p>
+          <p class="reservas-hint">Recibimos reservas de martes a domingo, entre las 12:00 m. y las 9:00 p. m. Para grupos de más de 12 personas, escríbenos directamente.</p>
+        </div>
+
+        <form class="reserva-form gingham-frame reveal" id="reserva-form" novalidate>
+          <div class="field field-full">
+            <label for="f-nombre">Nombre</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="e-nombre">
+            <p class="field-error" id="e-nombre"></p>
+          </div>
+          <div class="field field-full">
+            <label for="f-telefono">Teléfono</label>
+            <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required placeholder="Ej.: 300 000 0000" aria-describedby="e-telefono">
+            <p class="field-error" id="e-telefono"></p>
+          </div>
+          <div class="field">
+            <label for="f-fecha">Fecha</label>
+            <input id="f-fecha" name="fecha" type="date" required aria-describedby="e-fecha">
+            <p class="field-error" id="e-fecha"></p>
+          </div>
+          <div class="field">
+            <label for="f-hora">Hora</label>
+            <input id="f-hora" name="hora" type="time" required min="12:00" max="21:00" step="900" aria-describedby="e-hora">
+            <p class="field-error" id="e-hora"></p>
+          </div>
+          <div class="field field-full">
+            <label for="f-personas">Número de personas</label>
+            <select id="f-personas" name="personas" required aria-describedby="e-personas">
+              <option value="">Elige una opción</option>
+              <option>1</option><option selected>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10</option><option>11</option><option>12</option>
+            </select>
+            <p class="field-error" id="e-personas"></p>
+          </div>
+          <div class="field field-full">
+            <label for="f-comentario">Comentario <span class="optional">(opcional)</span></label>
+            <textarea id="f-comentario" name="comentario" rows="3" maxlength="300" placeholder="Cumpleaños, alergias, silla para bebé…"></textarea>
+          </div>
+          <button class="btn btn-tomato btn-block field-full" type="submit">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Enviar reserva por WhatsApp
+          </button>
+          <p class="form-status field-full" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="gingham-strip" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Pane e Basilico</p>
+        <p>Cocina italiana casera · Popayán, Colombia</p>
+      </div>
+      <ul class="socials" aria-label="Redes sociales (enlaces de ejemplo)">
+        <li><a href="#" aria-label="Instagram (enlace de ejemplo)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook (enlace de ejemplo)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a></li>
+        <li><a href="#" aria-label="TikTok (enlace de ejemplo)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v12a4 4 0 1 1-4-4"/><path d="M14 3c0 3 2 5 5 5"/></svg></a></li>
+      </ul>
+      <p class="footer-legal">© <span id="year">2026</span> · Proyecto de demostración · Diseñado por Carlos Daniel Cuellar</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20hacer%20una%20consulta%20en%20Trattoria%20Pane%20e%20Basilico." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <button class="lightbox-close" type="button" aria-label="Cerrar foto">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
